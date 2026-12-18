@@ -1,0 +1,15 @@
+{
+  "name": "pipeline",
+  "private": true,
+  "dependencies": {
+    "@pulumi/delivery": "file:sdks/delivery-delivery",
+    "@pulumi/pulumi": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  },
+  "allowScripts": {
+    "file:sdks/delivery-delivery": true
+  }
+}

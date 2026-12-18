@@ -1,0 +1,5 @@
+name: blue-green-delivery
+runtime: nodejs
+description: Blue/Green - every merge rolls out blue/green with an agentic gate and manual/deterministic gates
+packages:
+  delivery: delivery@0.2.0
